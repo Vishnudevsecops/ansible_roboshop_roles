@@ -1,0 +1,6 @@
+- name: " setupu {{ component }} server "
+  hosts: "{{ component }}"
+  become: true
+
+  roles:
+    - "{{ component }}"
